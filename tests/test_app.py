@@ -99,6 +99,7 @@ class TestAppBasic(TestAppBase):
         options.syshostfile = ''
         options.tdstream = ''
         options.delay = 0.1
+        options.maxconn = 20
         app = make_app(make_handlers(loop, options), get_app_settings(options))
         return app
 
